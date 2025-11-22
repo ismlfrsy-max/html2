@@ -1,0 +1,17 @@
+
+
+.fade-scroll {
+  opacity: 0;
+  transform: translateX(-3px);   /* dari kiri sedikit saja */
+  transition: opacity .9s ease, transform 1s ease;
+}
+
+.fade-scroll.show {
+  opacity: 1;
+  transform: translateX(0);
+}
+img {
+  width: 300px;
+  height: 300px;
+  display: block;
+}

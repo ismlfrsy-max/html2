@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tugas CSS Komponen</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h2>Solusi Tugas CSS Komponen</h2>
+
+  <!-- 1. Dismissible Alert -->
+  <div class="section">
+    <h3>1️⃣ Alert Info</h3>
+    <div class="alert">
+      <p>ℹ️ Info: Pastikan data Anda sudah lengkap sebelum dikirim.</p>
+      <button class="close" onclick="this.parentElement.style.display='none'">x</button>
+    </div>
+  </div>
+
+  <!-- 2. Profile Card -->
+  <div class="section">
+    <h3>2. Profile Card dengan Status Badge</h3>
+    <div class="profile-card">
+      <div class="photo-wrapper">
+        <img src="foto diri.jpg" alt="Ismail Hasan">
+        <div class="status"></div>
+      </div>
+      <h3>Ismail Hasan</h3>
+      <p>UI/UX Designer</p>
+    </div>
+  </div>
+
+  <!-- 3. Pricing Cards -->
+  <div class="section">
+    <h3>3. Responsive Pricing Cards (Flexbox)</h3>
+    <div class="pricing-container">
+      
+      <div class="pricing-card">
+        <h4>Paket Dasar</h4>
+        <h2>$15</h2>
+        <p>5 Pengguna</p>
+        <p>2 GB Penyimpanan</p>
+        <p>Dukungan Email</p>
+        <button class="btn-blue">Pilih Dasar</button>
+      </div>
+
+      <div class="pricing-card highlight">
+        <h4>Paket PRO</h4>
+        <h2>$49</h2>
+        <p>20 Pengguna</p>
+        <p>10 GB Penyimpanan</p>
+        <p>Dukungan Prioritas</p>
+        <button class="btn-red">Beli PRO</button>
+      </div>
+
+      <div class="pricing-card">
+        <h4>Paket Bisnis</h4>
+        <h2>$99</h2>
+        <p>Tak Terbatas</p>
+        <p>50 GB Penyimpanan</p>
+        <p>Dukungan 24/7</p>
+        <button class="btn-green">Hubungi Kami</button>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

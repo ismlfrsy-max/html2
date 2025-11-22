@@ -1,0 +1,47 @@
+.card {
+  background: blueviolet;
+  text-align: center;
+  place-content: center;
+  place-items: center;
+  height: 200px;
+  width: 200px;
+  border: 2px solid #eee;
+  border-radius: 6px;
+}
+/* wadah flexbox wajib display nya flex */
+.pricing-area {
+  display: flex;
+  flex-direction: row;
+  /* row  */
+
+  /* atur jarak antara card */
+  gap: 14px;
+  /* atur posisi horizontal */
+  justify-content: center;
+  align-items: center;
+}
+h1 {
+    color: rgb(115, 30, 194) !important;
+}
+h2 {
+    color: rgb(115, 30, 194) !important;
+}
+.pro-blue {
+    border: 3px solid blueviolet;
+    width: 250px;
+    height: 230px;
+
+}
+.alert {
+    display: flex;
+    background-color: blueviolet;
+    border: 2px solid blue;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    border-radius: 10px;
+}
+.alert button {
+    font-size: 8px;
+    background-color: blueviolet;
+}

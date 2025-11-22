@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en" class="transition-colors duration-500">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tailwind CSS Basic</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      // Konfigurasi Tailwind untuk dark mode 'class'
+      tailwind.config = {
+        darkMode: 'class',
+      }
+    </script>
+  </head>
+  <!-- dark: => untuk mengatur class saat dark mode -->
+  <body class="bg-white text-black dark:bg-gray-900 dark:text-white">
+    <!-- container = area dengan jarak di kiri kanan -->
+    <!-- mx-auto = margin left right auto = biar ketengah  -->
+    <!-- p-4 = padding 1 rem (16px) -->
+    <!-- bg-blue-200 = background biru kecerahan 200 -->
+    <div class="container mx-auto p-4 bg-blue-200 dark:bg-blue-900">
+      <h1 class="text-6xl font-bold underline mb-5">Hello world!</h1>
+      <!-- styling buttons -->
+      <!-- hover: => saat element di arahkan -->
+      <!-- rounded-full => border radius bulat full -->
+      <!-- px-5 => padding x (left-right) -->
+      <!-- py-2 => padding y (top-bottom) -->
+      <!-- text-sm => text small (kecil) -->
+      <!-- font-semibold => text agak tebal -->
+      <button
+        type="button"
+        class="bg-green-600 hover:bg-red-700 text-white hover:text-black rounded-full px-5 py-2 text-sm font-semibold"
+      >
+        Simpan Data
+      </button>
+
+      <button
+        id="darkModeToggle"
+        class="px-4 py-2 bg-gray-800 text-white rounded hover:bg-gray-700"
+      >
+        Toggle Dark Mode
+      </button>
+      <!-- wajib ada class flex display: flex -->
+       <!-- flex: col flex direction coloum (mobile) -->
+        <!-- md:flex-row : flex direction row (medium ++) -->
+         <!-- gap-4  jarak antar flex item -->
+      <div class="flex flex-col md:flex-row gap-4">
+        <div class="bg-green-400 p-4 flex-1">box-1</div>
+        <div class="bg-green-400 p-4 flex-1">box-1</div>
+        <div class="bg-green-500 p-4 flex-1">box-1</div>
+        <div class="bg-green-700 p-4 flex-1">box-1</div>
+      </div>
+      <br>
+      <hr><br>
+
+      <!-- grid basic di tailwind -->
+       <!-- wajib ada class grid display: grid; -->
+        <!--grid-cols-4 atur jumlah colom  -->
+       <div class="grid grid-cols-4 gap-6 p-6">
+        <div class="bg-red-300 p-4 rounded-md">
+            card1
+        </div>
+
+        <div class="bg-red-300 p-4 rounded-md">
+            card1
+        </div>
+
+        <div class="bg-red-300 p-4 rounded-md">
+            card1
+        </div>
+
+        <div class="bg-red-300 p-4 rounded-md">
+            card1
+        </div>
+       </div>
+       <!-- navbar menu -->
+        <header>
+            <div class="flex mx-auto p-4 bg-indigo-800 justify-between rounded-md">
+                <div class="text-xl text-black">
+                    warung semesta
+                </div>
+                <!-- hidden display none (mobile) -->
+                <nav class="hidden md:flex gap-3 text-sm">
+                    <a href="#" class="bg-indigo-700 text-white hover:text-gray-300 px-4 py-1 rounded-md">Home</a>
+                    <a href="#" class="bg-indigo-700 text-white hover:text-gray-300 px-4 py-1 rounded-md">About</a>
+                    <a href="#" class="bg-indigo-700 text-white hover:text-gray-300 px-4 py-1 rounded-md">Services</a>
+                    <a href="#" class="bg-indigo-700 text-white hover:text-gray-300 px-4 py-1 rounded-md">Contact</a>
+                </nav>
+                <!-- humberger menu muncul saat di hp  -->
+                 <button class="md:hidden text-2xl text-white">☰</button>
+            </div>
+
+        </header>
+    </div>
+
+    <!-- script di bawah ini untuk mengatur dark mode -->
+    <script>
+      const htmlElement = document.documentElement
+      const toggleBtn = document.getElementById('darkModeToggle')
+
+      function updateButtonLabel() {
+        if (htmlElement.classList.contains('dark')) {
+          toggleBtn.textContent = 'Dark Mode: On'
+        } else {
+          toggleBtn.textContent = 'Dark Mode: Off'
+        }
+      }
+
+      // Set label saat awal load halaman sesuai setting dark mode
+      if (localStorage.getItem('theme') === 'dark') {
+        htmlElement.classList.add('dark')
+      }
+      updateButtonLabel()
+
+      toggleBtn.addEventListener('click', () => {
+        htmlElement.classList.toggle('dark')
+        if (htmlElement.classList.contains('dark')) {
+          localStorage.setItem('theme', 'dark')
+        } else {
+          localStorage.removeItem('theme')
+        }
+        updateButtonLabel()
+      })
+    </script>
+  </body>
+</html>
+umi itu paket nya nggak usah dibuka kalau bisa terus kalau bisa ditambahin uang 50rb aja sama beberapa ie kalau bisa ditambahin beberapa item lagi biar lengkap makasih

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tugas Komponen CSS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1. ALERT INFO -->
+  <div class="box">
+    <h3>1️⃣ Alert Info</h3>
+    <div class="alert">
+      <p>ℹ️ Info: Pastikan data Anda sudah lengkap sebelum dikirim.</p>
+      <button class="close" onclick="this.parentElement.style.display='none'">×</button>
+    </div>
+  </div>
+
+  <!-- 2. PROFILE CARD -->
+  <div class="box">
+    <h3>2️⃣ Profile Card</h3>
+    <div class="profile-card">
+      <div class="avatar">
+        <img src="foto diri.jpg" alt="Foto Profil">
+        <span class="badge">Active</span>
+      </div>
+      <h4>Ismail Hasan</h4>
+      <p>UI/UX Designer</p>
+    </div>
+  </div>
+
+  <!-- 3. PRICING CARD -->
+  <div class="box">
+    <h3>3️⃣ Pricing Card</h3>
+    <div class="pricing-container">
+      <div class="card">
+        <h4>Basic</h4>
+        <p class="price">Rp50.000</p>
+        <p>1 Project<br>Community Support</p>
+        <button>Pilih Paket</button>
+      </div>
+
+      <div class="card highlight">
+        <h4>Pro</h4>
+        <p class="price">Rp150.000</p>
+        <p>5 Projects<br>Priority Support</p>
+        <button>Pilih Paket</button>
+      </div>
+
+      <div class="card">
+        <h4>Enterprise</h4>
+        <p class="price">Rp300.000</p>
+        <p>Unlimited Projects<br>Dedicated Support</p>
+        <button>Pilih Paket</button>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

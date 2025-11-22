@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+<link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css"
+/>
+
+</head>
+<style>
+/* Styling untuk navbar */
+.navbar {
+  text-align: center;
+  margin: 20px 0;
+}
+
+/* Styling tombol navigasi */
+.nav-btn {
+  display: inline-block;
+  text-decoration: none;
+  background: #f0f0f0;
+  color: #333;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 20px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+/* Saat kursor diarahkan ke tombol */
+.nav-btn:hover {
+  background: #e0e0e0;
+}
+
+/* Tombol halaman aktif (yang sedang dibuka) */
+.nav-btn.active {
+  background: #2563eb; /* warna biru */
+  color: #fff;
+}
+
+</style>
+<body>
+    <main class="container">
+    <h1>html 5 form tutorial</h1>
+    <hr />
+    <form>
+        <div>
+            <!-- tips shortchat input tipenya -->
+            <label for="inputname">nama lengkap</label>
+            <input type="text" name="nama lengkap" id="inputname">
+        </div>
+        <div>
+            <!-- tips shortchat input tipenya -->
+            <label for="inputage">umur</label>
+            <input type="number" name="umur" id="inputage">
+        </div>
+        <div>
+            <!-- tips shortchat input tipenya -->
+            <label for="inputbio">biografi</label>
+           <textarea name="biografi" id="inputbio"></textarea>
+        </div>
+        <div>
+            <p>jenis kelamin</p>
+            <input type="radio" name="jenis_kelamin" id="inputlanang" />
+            <label for="inputlanang">laki laki</label>
+            <input type="radio" name="jenis_kelamin" id="inputwedok" />
+            <label for="inputwedok">perempuan</label>
+            <br /><br />
+            
+        </div>
+        <div>
+            <p>hobby</p>
+            <input type="checkbox" name="hobby" id="inputmancing">
+            <label for="inputmancing">mancing</label>
+            <input type="checkbox" name="hobby" id="inputberenang">
+            <label for="inputberenang">berenag</label>
+            <input type="checkbox" name="hobby" id="inputbersepeda">
+            <label for="inputbersepeda">bersepeda</label>
+            <input type="checkbox" name="hobby" id="inputngoding">
+            <label for="inputngoding">ngoding</label>
+            <input type="checkbox" name="hobby" id="inputgame">
+            <label for="inputgame">main game</label>
+            <input type="checkbox" name="hobby" id="inputturu">
+            <label for="inputturu">tidur</label>
+            <br /><br />
+        </div>
+        <div>
+            <label for="inputkota">asal kota</label>
+            <select name="asal_kota" id="inputkota">
+                <option value="jkt">jakarta</option>
+                <option value="amb">ambarawa</option>
+                <option value="yog">yogyakarta</option>
+                <option value="bks">bekasi</option>
+                <option value="prj">purworejo</option>
+            </select>
+        </div>
+        <div>
+            <label for="inputDate">tanggal lahir</label>
+            <input type="date" name="tg_lahir" id="inputDate">
+
+        </div>
+        <div>
+            <label for="inputemail">alamat email</label>
+            <input type="email" name="email" id="inputemail">
+        </div>
+        <div>
+            <label for="inputpass">password</label>
+            <input type="password" name="password" id="inputpass">
+        </div>
+            <label for="inputfile">upload foto</label>
+            <input type="file" name="foto" id="inputfile">
+        <div>
+            <label for="inputfile">upload foto</label>
+            <input type="button" name="foto" id="inputfile">
+        </div>
+        <!-- action button -->
+        <div class="grid">
+            <button type="">batal</button>
+            <button type="submit">simpan</button>
+        </div>
+        <nav class="navbar">
+  <a href="/tugas/tugas html 2/index.html" class="nav-btn active">Beranda</a>
+  <a href="/tugas/tugas html 2/biodata.html" class="nav-btn active">Biodata</a>
+  <a href="jadwal.html" class="nav-btn active">Jadwal</a>
+  <a href="galeri.html" class="nav-btn active">Galeri</a>
+  <a href="feedback.html" class="nav-btn active">Feedback</a>
+</nav>
+
+        
+    </form>
+    </main>
+    
+
+
+</body>
+</html>

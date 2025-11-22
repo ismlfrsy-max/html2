@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS3: Display & Flexbox</title>
+    <!-- pico css -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css"
+    />
+    <!-- style css -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- beri space di kiri-kanan halaman -->
+    <div class="container">
+      <h1>CSS3: Display & Flexbox</h1>
+      <hr />
+      <h2>Bagian 1: Display</h2>
+
+      <!-- grid area -->
+
+      <div class="grid">
+        
+        <!-- card box a -->
+        <div class="card">
+          <code>display:block</code>
+          <div class="area">
+            <h3>Box X</h3>
+            <p>(Konten X)</p>
+          </div>
+          <div class="area">
+            <h3>Box X</h3>
+            <p>(Konten X)</p>
+          </div>
+        </div>
+        <!-- end card box a -->
+      
+      
+        <!-- card box b -->
+
+        <div class="card">
+          <code>Display: inline-block</code>
+          <div class="area area-ib">
+            <h3>Box b</h3>
+            <p>(Konten X)</p>
+          </div>
+          <div class="area area-ib">
+            <h3>Box X</h3>
+            <p>(Konten X)</p>
+          </div>
+        </div>
+        <!-- end card box b -->
+
+        <!-- card inline c -->
+
+        <div class="card">
+          <code>Display: inline</code>
+          <div class="area area-in">
+            <p>E1</p>
+            <P>E2</P>
+            <P>E3</P>
+          </div>
+        </div>
+        <!-- end card inline c -->
+
+         <!-- card box d -->
+
+        <div class="card">
+          <code>Display: none</code>
+          <div class="area area-none">
+            <h3>Box b</h3>
+            <p>(Konten X)</p>
+          </div>
+        </div>
+        <!-- end card box d -->
+    
+      
+      </div>
+
+      <!-- end grid area -->
+       <br>
+       <hr>
+       <br>
+       <h2>bagian 2 flexbox (basic)</h2>
+       <div class="flexbox-area">
+        <div class="card">
+           1 game
+        </div>
+        <div class="card">
+          2 anime
+        </div>
+        <div class="card">
+          3 sport
+        </div>
+       </div>
+
+    </div>
+    <br><br><br>
+  </body>
+</html>
